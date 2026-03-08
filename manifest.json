@@ -1,0 +1,45 @@
+{
+  "identifier": "com.nexion.official.quick-commands",
+  "name": "Quick Commands",
+  "version": "1.0.0",
+  "description": "Power-user keyboard shortcuts.",
+  "author": "Nexion",
+  "main": "main.js",
+  "icon": "icon.png",
+  "activationEvents": [
+    "onStartup"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "id": "quickcommands.clear-terminal",
+        "title": "Quick Commands: Clear Terminal"
+      },
+      {
+        "id": "quickcommands.refresh-git",
+        "title": "Quick Commands: Refresh Git"
+      },
+      {
+        "id": "quickcommands.refresh-finder",
+        "title": "Quick Commands: Refresh Finder"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "quickcommands.clear-terminal",
+        "key": "cmd+shift+k"
+      },
+      {
+        "command": "quickcommands.refresh-git",
+        "key": "cmd+shift+g"
+      },
+      {
+        "command": "quickcommands.refresh-finder",
+        "key": "cmd+shift+f"
+      }
+    ]
+  },
+  "permissions": [
+    "filesystem.read"
+  ]
+}
